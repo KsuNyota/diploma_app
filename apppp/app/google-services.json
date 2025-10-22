@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "761439915672",
+    "firebase_url": "https://dbehelper-default-rtdb.firebaseio.com",
+    "project_id": "dbehelper",
+    "storage_bucket": "dbehelper.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:761439915672:android:d24632538feae1e0630aed",
+        "android_client_info": {
+          "package_name": "com.example.e_helper"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBz_jYOiToO7nDoJeWEX0MdGfp-5g3n_9s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

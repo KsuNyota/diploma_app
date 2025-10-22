@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="10dp"
+    android:orientation="vertical"
+    android:padding="10dp">
+
+
+    <TextView
+        android:layout_margin="3dp"
+        android:id="@+id/textView3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="department" />
+
+    <LinearLayout
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_margin="3dp"
+            android:id="@+id/F"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="F" />
+
+        <TextView
+            android:layout_margin="3dp"
+            android:id="@+id/I"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="I" />
+
+        <TextView
+            android:layout_margin="3dp"
+            android:id="@+id/O"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="O" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_margin="3dp"
+        android:id="@+id/descr"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Description" />
+
+    <TextView
+        android:layout_margin="3dp"
+        android:id="@+id/stairs"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Stairs" />
+
+    <TextView
+        android:layout_margin="3dp"
+        android:id="@+id/classsss"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Class" />
+
+    <ImageView
+        android:layout_margin="3dp"
+        android:id="@+id/imageSet"
+        android:layout_width="250dp"
+        android:layout_height="250dp"
+        android:src="@drawable/edittexts" />
+    <TextView
+        android:layout_margin="3dp"
+        android:textStyle="bold"
+        android:fontFamily="@font/czizh"
+        android:id="@+id/time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="13:56" />
+    <Button
+        android:layout_margin="3dp"
+        android:id="@+id/btnDone"
+        android:layout_width="250dp"
+        android:backgroundTint="#00FF7F"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/czizh"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        android:text="✔" />
+
+
+
+
+
+</LinearLayout>

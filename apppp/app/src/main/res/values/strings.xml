@@ -1,0 +1,61 @@
+<resources>
+    <string name="app_name">E_HELPER</string>
+    <string name="e_helper">E_HELPER</string>
+    <string name="todo">TODO</string>
+    <string name="auth">Авторизация</string>
+    <string name="title_activity_menu_admin">menu_admin</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Android Studio</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+
+    <string name="menu_home">Подписи</string>
+    <string name="menu_gallery">Выход</string>
+    <string name="signatures">Подписи</string>
+    <string name="questions">Заявки</string>
+    <string name="logout">Выход</string>
+    <string name="open_nav">Open Navigation Drawer</string>
+    <string name="close_nav">Close Navigation Drawer</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="allUsers">Пользователи</string>
+    <string name="addUser">Добавить пользователя</string>
+    <string name="admin">Администратор</string>
+    <string name="user">Пользователь</string>
+    <string name="addU">Добавить пользователя</string>
+    <string name="canel">Отмена</string>
+    <string name="doneQuestions">Решенные заявки</string>
+    <string name="kvadro">КВАДРО НН</string>
+    <string name="kvadronn">КВАДРО НН ремонт</string>
+    <string name="search">поиск по ФИО</string>
+    <string name="s">поиск</string>
+    <string name="addq">Отправить заявку</string>
+    <string name="myq">Мои заявки</string>
+    <string name="go">Отправить</string>
+    <string name="addPhoto">Прикрепить фото</string>
+    <string name="allcount">Общее количество выполненных заявок:</string>
+    <string name="starsGo">Отправить</string>
+    <string name="newP">Новая заявка!</string>
+
+    <string-array name="departmentsUsers">
+        <item>IT-отдел</item>
+        <item>1 НХО</item>
+        <item>2 НХО</item>
+        <item>Травма</item>
+        <item>ЧЛХ</item>
+        <item>Хирургия</item>
+        <item>АРО</item>
+        <item>ОРИТ</item>
+        <item>1 поликлиника</item>
+        <item>2 поликлиника</item>
+        <item>Детское отделение</item>
+        <item>МОРГ</item>
+        <item>Диагностика</item>
+        <item>Лаборатория</item>
+        <item>Статистика</item>
+        <item>Неврология</item>
+        <item>Бухгалтерия</item>
+    </string-array>
+</resources>
